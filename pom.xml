@@ -13,7 +13,7 @@
 
     <groupId>com.lightwell</groupId>
     <artifactId>rmarting-apache-cxf-hello-world</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.0.1-SNAPSHOT</version>
     <name>rmarting-apache-cxf-hello-world</name>
     <description>Hello World REST endpoint with Spring Boot and Apache CXF OAuth2</description>
 
