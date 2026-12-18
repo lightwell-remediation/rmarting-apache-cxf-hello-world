@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:3f70df2f-1e10-4b2c-a576-73fc2d141614",
+  "serialNumber": "urn:uuid:f154034b-3714-499c-a1f8-397c6b5aca71",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-18T16:08:11Z",
+    "timestamp": "2026-12-18T16:12:54Z",
     "tools": {
       "components": [
         {
@@ -17,15 +17,15 @@
       ]
     },
     "component": {
-      "bom-ref": "869c41f18bb9e3a9",
+      "bom-ref": "4788e24c9cf3a9de",
       "type": "application",
       "name": "rmarting-apache-cxf-hello-world",
-      "version": "1.0.0-SNAPSHOT"
+      "version": "1.0.1-SNAPSHOT"
     }
   },
   "components": [
     {
-      "bom-ref": "pkg:maven/org.eclipse.angus/angus-activation@2.0.3?package-id=4238aa53bfb45348",
+      "bom-ref": "pkg:maven/org.eclipse.angus/angus-activation@2.0.3?package-id=23f61549394fcaca",
       "type": "library",
       "group": "org.eclipse.angus",
       "name": "angus-activation",
@@ -150,7 +150,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -162,12 +162,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/angus-activation-2.0.3.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/angus-activation-2.0.3.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml/classmate@1.7.3?package-id=75750f440478c5d8",
+      "bom-ref": "pkg:maven/com.fasterxml/classmate@1.7.3?package-id=f6687a8e5d39d6c9",
       "type": "library",
       "group": "com.fasterxml",
       "name": "classmate",
@@ -232,7 +232,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -244,12 +244,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/classmate-1.7.3.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/classmate-1.7.3.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/commons-logging/commons-logging@1.3.6?package-id=a18db6bb0cce5306",
+      "bom-ref": "pkg:maven/commons-logging/commons-logging@1.3.6?package-id=f0f6566576faa49d",
       "type": "library",
       "group": "commons-logging",
       "name": "commons-logging",
@@ -302,7 +302,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -314,12 +314,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/commons-logging-1.3.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/commons-logging-1.3.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-core@4.2.2?package-id=a6951b62faf668b9",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-core@4.2.2?package-id=070dc86109856a39",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-core",
@@ -372,7 +372,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -384,12 +384,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-core-4.2.2.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-core-4.2.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@4.2.2?package-id=1f58728ed26b5d76",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@4.2.2?package-id=4380d427d4270988",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-frontend-jaxrs",
@@ -442,7 +442,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -454,12 +454,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-frontend-jaxrs-4.2.2.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-frontend-jaxrs-4.2.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@4.2.2?package-id=5881d3e8cbe53563",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-client@4.2.2?package-id=906d1808f291be1d",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-client",
@@ -512,7 +512,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -524,12 +524,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-client-4.2.2.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-client-4.2.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@4.2.2.rhlw-00006?package-id=d497bdf5d32d21ce",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@4.2.2.rhlw-00006?package-id=fc32d7cc9ca9bfc7",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-json-basic",
@@ -582,7 +582,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -594,12 +594,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-json-basic-4.2.2.rhlw-00006.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-json-basic-4.2.2.rhlw-00006.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@4.2.2.rhlw-00006?package-id=cd72ee8b31fb57c1",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@4.2.2.rhlw-00006?package-id=91fed4253279b1f3",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-security-jose",
@@ -652,7 +652,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -664,12 +664,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-jose-4.2.2.rhlw-00006.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-jose-4.2.2.rhlw-00006.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@4.2.2.rhlw-00006?package-id=b16f79f397c7b425",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@4.2.2.rhlw-00006?package-id=2c8b77d9041db9a5",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-security-jose-jaxrs",
@@ -722,7 +722,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -734,12 +734,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-jose-jaxrs-4.2.2.rhlw-00006.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-jose-jaxrs-4.2.2.rhlw-00006.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@4.2.2.rhlw-00006?package-id=0efb68d42a7d1d5b",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@4.2.2.rhlw-00006?package-id=0de5b393ec2ac946",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-rs-security-oauth2",
@@ -792,7 +792,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -804,12 +804,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-oauth2-4.2.2.rhlw-00006.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-rs-security-oauth2-4.2.2.rhlw-00006.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-security@4.2.2?package-id=6762e8e41153cb30",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-security@4.2.2?package-id=3208b5ed235c3853",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-security",
@@ -862,7 +862,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -874,12 +874,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-security-4.2.2.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-security-4.2.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.2?package-id=d44427fec6c6f85e",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.2?package-id=fdcea1d6373fea71",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-rt-transports-http",
@@ -932,7 +932,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -944,12 +944,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-transports-http-4.2.2.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-rt-transports-http-4.2.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-spring-boot-autoconfigure@4.2.2?package-id=f0fd7dfe6d85e127",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-spring-boot-autoconfigure@4.2.2?package-id=3f8c1dd057585ad4",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-spring-boot-autoconfigure",
@@ -1002,7 +1002,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1014,12 +1014,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-spring-boot-autoconfigure-4.2.2.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-spring-boot-autoconfigure-4.2.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.cxf/cxf-spring-boot-starter-jaxrs@4.2.2?package-id=64a49b45bc9a4333",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-spring-boot-starter-jaxrs@4.2.2?package-id=17c062cc51b10073",
       "type": "library",
       "group": "org.apache.cxf",
       "name": "cxf-spring-boot-starter-jaxrs",
@@ -1072,7 +1072,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1084,12 +1084,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/cxf-spring-boot-starter-jaxrs-4.2.2.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/cxf-spring-boot-starter-jaxrs-4.2.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.hibernate.validator/hibernate-validator@9.0.1.Final?package-id=9d88bc74627519d1",
+      "bom-ref": "pkg:maven/org.hibernate.validator/hibernate-validator@9.0.1.Final?package-id=b94eedca66b1bd5d",
       "type": "library",
       "group": "org.hibernate.validator",
       "name": "hibernate-validator",
@@ -1190,7 +1190,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1202,12 +1202,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/hibernate-validator-9.0.1.Final.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/hibernate-validator-9.0.1.Final.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.sun.xml.bind.jaxb/isorelax@20090621?package-id=81371a2038dab16d",
+      "bom-ref": "pkg:maven/com.sun.xml.bind.jaxb/isorelax@20090621?package-id=56bc646c07ae20e9",
       "type": "library",
       "group": "com.sun.xml.bind.jaxb",
       "name": "isorelax",
@@ -1261,7 +1261,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1273,12 +1273,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/woodstox-core-7.2.0.jar:com.sun.xml.bind.jaxb:isorelax"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/woodstox-core-7.2.0.jar:com.sun.xml.bind.jaxb:isorelax"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2?package-id=aa26d34efe938059",
+      "bom-ref": "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2?package-id=cd8c36df70794a2b",
       "type": "library",
       "group": "com.sun.istack",
       "name": "istack-commons-runtime",
@@ -1579,7 +1579,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1591,12 +1591,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/istack-commons-runtime-4.1.2.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/istack-commons-runtime-4.1.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?package-id=57b719f1dced5819",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?package-id=9e781ad6e1e215b1",
       "type": "library",
       "group": "com.fasterxml.jackson.core",
       "name": "jackson-annotations",
@@ -1733,7 +1733,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1745,12 +1745,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jackson-annotations-2.21.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-annotations-2.21.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/tools.jackson.core/jackson-core@3.1.2?package-id=8ba2d6f186ce1999",
+      "bom-ref": "pkg:maven/tools.jackson.core/jackson-core@3.1.2?package-id=520d3624008c19bb",
       "type": "library",
       "group": "tools.jackson.core",
       "name": "jackson-core",
@@ -1823,7 +1823,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1835,12 +1835,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jackson-core-3.1.2.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-core-3.1.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/tools.jackson.core/jackson-databind@3.1.2?package-id=ff509ee340fd95ff",
+      "bom-ref": "pkg:maven/tools.jackson.core/jackson-databind@3.1.2?package-id=9cd19c9b96748cdc",
       "type": "library",
       "group": "tools.jackson.core",
       "name": "jackson-databind",
@@ -1913,7 +1913,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -1925,12 +1925,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jackson-databind-3.1.2.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jackson-databind-3.1.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4?package-id=b9c2a54e1a329d4c",
+      "bom-ref": "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4?package-id=40caefe190bf245a",
       "type": "library",
       "group": "jakarta.activation",
       "name": "jakarta.activation-api",
@@ -2067,7 +2067,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -2079,12 +2079,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jakarta.activation-api-2.1.4.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.activation-api-2.1.4.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0?package-id=737701be51280585",
+      "bom-ref": "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0?package-id=68a77a2ba6fa125d",
       "type": "library",
       "group": "jakarta.annotation",
       "name": "jakarta.annotation-api",
@@ -2243,7 +2243,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -2255,12 +2255,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jakarta.annotation-api-3.0.0.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.annotation-api-3.0.0.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.validation/jakarta.validation-api@3.1.1?package-id=7c241193e6b15135",
+      "bom-ref": "pkg:maven/jakarta.validation/jakarta.validation-api@3.1.1?package-id=34dd49951a0b7f0c",
       "type": "library",
       "group": "jakarta.validation",
       "name": "jakarta.validation-api",
@@ -2373,7 +2373,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -2385,12 +2385,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jakarta.validation-api-3.1.1.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.validation-api-3.1.1.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@4.0.0?package-id=1b3ae45fdfe42ea0",
+      "bom-ref": "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@4.0.0?package-id=b09a834fdfdeb333",
       "type": "library",
       "group": "jakarta.ws.rs",
       "name": "jakarta.ws.rs-api",
@@ -2469,7 +2469,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -2481,12 +2481,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jakarta.ws.rs-api-4.0.0.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.ws.rs-api-4.0.0.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.4?package-id=9be5e027cecac052",
+      "bom-ref": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.4?package-id=b1cd237b8145407f",
       "type": "library",
       "group": "jakarta.xml.bind",
       "name": "jakarta.xml.bind-api",
@@ -2567,7 +2567,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -2579,12 +2579,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jakarta.xml.bind-api-4.0.4.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jakarta.xml.bind-api-4.0.4.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.6?package-id=ba3aaacda7d6f6f4",
+      "bom-ref": "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.6?package-id=112dfab00ccefb6b",
       "type": "library",
       "group": "org.glassfish.jaxb",
       "name": "jaxb-core",
@@ -2849,7 +2849,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -2861,12 +2861,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jaxb-core-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jaxb-core-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.6?package-id=e6437e3d25b0ea0f",
+      "bom-ref": "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.6?package-id=12cbb8c482b8af14",
       "type": "library",
       "group": "org.glassfish.jaxb",
       "name": "jaxb-runtime",
@@ -3131,7 +3131,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3143,12 +3143,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jaxb-runtime-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jaxb-runtime-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.jboss.logging/jboss-logging@3.6.3.Final?package-id=ce710a83432974b5",
+      "bom-ref": "pkg:maven/org.jboss.logging/jboss-logging@3.6.3.Final?package-id=ec7235d41080c7b0",
       "type": "library",
       "group": "org.jboss.logging",
       "name": "jboss-logging",
@@ -3297,7 +3297,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3309,12 +3309,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jboss-logging-3.6.3.Final.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jboss-logging-3.6.3.Final.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.jspecify.jspecify/jspecify@1.0.0?package-id=7fe2175bef10e43c",
+      "bom-ref": "pkg:maven/org.jspecify.jspecify/jspecify@1.0.0?package-id=ac1b7007ae78ae54",
       "type": "library",
       "name": "jspecify",
       "version": "1.0.0",
@@ -3362,16 +3362,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jspecify-1.0.0.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jspecify-1.0.0.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.slf4j/jul-to-slf4j@2.0.17?package-id=c9cb43868ceb613a",
+      "bom-ref": "pkg:maven/org.slf4j/jul-to-slf4j@2.0.17?package-id=c44bce867c47fd14",
       "type": "library",
       "group": "org.slf4j",
       "name": "jul-to-slf4j",
@@ -3468,7 +3468,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3480,12 +3480,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/jul-to-slf4j-2.0.17.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/jul-to-slf4j-2.0.17.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.25.4?package-id=d0e97e36ff80cd3d",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.25.4?package-id=b70fcab9768e9d83",
       "type": "library",
       "group": "org.apache.logging.log4j",
       "name": "log4j-api",
@@ -3542,7 +3542,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3554,12 +3554,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/log4j-api-2.25.4.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/log4j-api-2.25.4.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.25.4?package-id=c51f40582bae2dd8",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.25.4?package-id=bd0fd1c288263a73",
       "type": "library",
       "group": "org.apache.logging.log4j",
       "name": "log4j-to-slf4j",
@@ -3616,7 +3616,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3628,12 +3628,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/log4j-to-slf4j-2.25.4.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/log4j-to-slf4j-2.25.4.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/ch.qos.logback/logback-classic@1.5.32?package-id=6c60ddf21b1c9ecf",
+      "bom-ref": "pkg:maven/ch.qos.logback/logback-classic@1.5.32?package-id=bdcd8ab140c7fb60",
       "type": "library",
       "group": "ch.qos.logback",
       "name": "logback-classic",
@@ -3719,7 +3719,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3731,12 +3731,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/logback-classic-1.5.32.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/logback-classic-1.5.32.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/ch.qos.logback/logback-core@1.5.32?package-id=c90d7db5eaf7247e",
+      "bom-ref": "pkg:maven/ch.qos.logback/logback-core@1.5.32?package-id=6af51dbfe85edc23",
       "type": "library",
       "group": "ch.qos.logback",
       "name": "logback-core",
@@ -3822,7 +3822,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -3834,12 +3834,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/logback-core-1.5.32.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/logback-core-1.5.32.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/io.micrometer/micrometer-commons@1.16.5?package-id=12dcbded010f80c0",
+      "bom-ref": "pkg:maven/io.micrometer/micrometer-commons@1.16.5?package-id=6a78170f5d4e3fa4",
       "type": "library",
       "name": "micrometer-commons",
       "version": "1.16.5",
@@ -3911,16 +3911,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/micrometer-commons-1.16.5.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/micrometer-commons-1.16.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/io.micrometer/micrometer-observation@1.16.5?package-id=213b1fe6b0b1fcd9",
+      "bom-ref": "pkg:maven/io.micrometer/micrometer-observation@1.16.5?package-id=dce19cbb069cabfd",
       "type": "library",
       "name": "micrometer-observation",
       "version": "1.16.5",
@@ -3992,20 +3992,20 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/micrometer-observation-1.16.5.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/micrometer-observation-1.16.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.lightwell/rmarting-apache-cxf-hello-world@1.0.0-SNAPSHOT?package-id=5980155f00c6a8a4",
+      "bom-ref": "pkg:maven/com.lightwell/rmarting-apache-cxf-hello-world@1.0.1-SNAPSHOT?package-id=dbb0566267a8afd3",
       "type": "library",
       "group": "com.lightwell",
       "name": "rmarting-apache-cxf-hello-world",
-      "version": "1.0.0-SNAPSHOT",
+      "version": "1.0.1-SNAPSHOT",
       "licenses": [
         {
           "license": {
@@ -4014,15 +4014,15 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:org.springframework.boot.loader.launch.JarLauncher:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/com.lightwell/rmarting-apache-cxf-hello-world@1.0.0-SNAPSHOT",
+      "cpe": "cpe:2.3:a:org.springframework.boot.loader.launch.JarLauncher:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/com.lightwell/rmarting-apache-cxf-hello-world@1.0.1-SNAPSHOT",
       "externalReferences": [
         {
           "url": "",
           "hashes": [
             {
               "alg": "SHA-1",
-              "content": "e4aca2e3ad76aece7085ada6e8c8c21306351309"
+              "content": "32934579628c1811fc967ee1daffd32e6a7f1f6f"
             }
           ],
           "type": "build-meta"
@@ -4047,147 +4047,147 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:org.springframework.boot.loader.launch.JarLauncher:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:org.springframework.boot.loader.launch.JarLauncher:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting-apache-cxf-hello-world:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting-apache-cxf-hello-world:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting-apache-cxf-hello-world:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting-apache-cxf-hello-world:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting_apache_cxf_hello_world:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting_apache_cxf_hello_world:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting_apache_cxf_hello_world:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting_apache_cxf_hello_world:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting-apache-cxf-hello:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting-apache-cxf-hello:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting-apache-cxf-hello:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting-apache-cxf-hello:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting_apache_cxf_hello:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting_apache_cxf_hello:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting_apache_cxf_hello:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting_apache_cxf_hello:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:org.springframework.boot:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:org.springframework.boot:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:org.springframework.boot:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:org.springframework.boot:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting-apache-cxf:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting-apache-cxf:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting-apache-cxf:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting-apache-cxf:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting_apache_cxf:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting_apache_cxf:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting_apache_cxf:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting_apache_cxf:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting-apache:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting-apache:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting-apache:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting-apache:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting_apache:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting_apache:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting_apache:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting_apache:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:springframework:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:springframework:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:springframework:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:springframework:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:com.lightwell:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:com.lightwell:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:com.lightwell:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:com.lightwell:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:JarLauncher:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:JarLauncher:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:JarLauncher:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:JarLauncher:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:lightwell:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:lightwell:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:lightwell:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:lightwell:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:rmarting:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:rmarting:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:launch:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:launch:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:launch:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:launch:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:loader:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:loader:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:loader:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:loader:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:boot:rmarting-apache-cxf-hello-world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:boot:rmarting-apache-cxf-hello-world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:boot:rmarting_apache_cxf_hello_world:1.0.0-SNAPSHOT:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:boot:rmarting_apache_cxf_hello_world:1.0.1-SNAPSHOT:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -4199,12 +4199,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.17?package-id=7409f88d540d5f30",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.17?package-id=5cb5f77739d27ecf",
       "type": "library",
       "group": "org.slf4j",
       "name": "slf4j-api",
@@ -4277,7 +4277,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -4289,12 +4289,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/slf4j-api-2.0.17.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/slf4j-api-2.0.17.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.yaml/snakeyaml@2.5?package-id=209fab1a67dfca8d",
+      "bom-ref": "pkg:maven/org.yaml/snakeyaml@2.5?package-id=432a4e091bcfdf27",
       "type": "library",
       "group": "org.yaml",
       "name": "snakeyaml",
@@ -4351,7 +4351,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -4363,12 +4363,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/snakeyaml-2.5.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/snakeyaml-2.5.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-aop@7.0.7?package-id=378be27c4c77b424",
+      "bom-ref": "pkg:maven/org.springframework/spring-aop@7.0.7?package-id=3e795898a4daddb0",
       "type": "library",
       "name": "spring-aop",
       "version": "7.0.7",
@@ -4453,16 +4453,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-aop-7.0.7.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-aop-7.0.7.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-beans@7.0.7?package-id=cfd6b1d4fce768a7",
+      "bom-ref": "pkg:maven/org.springframework/spring-beans@7.0.7?package-id=7f634bb4d53ebfcc",
       "type": "library",
       "name": "spring-beans",
       "version": "7.0.7",
@@ -4547,16 +4547,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-beans-7.0.7.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-beans-7.0.7.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot@4.0.6?package-id=b89a3fd7d7e1b20e",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot@4.0.6?package-id=41db6bf10192ead5",
       "type": "library",
       "name": "spring-boot",
       "version": "4.0.6",
@@ -4668,16 +4668,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@4.0.6?package-id=5e7d275f592b4f1f",
+      "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@4.0.6?package-id=08921868381cd289",
       "type": "library",
       "name": "spring-boot-autoconfigure",
       "version": "4.0.6",
@@ -4813,16 +4813,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-autoconfigure-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-autoconfigure-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/spring-boot-http-converter/spring-boot-http-converter@4.0.6?package-id=306c12c571067ea6",
+      "bom-ref": "pkg:maven/spring-boot-http-converter/spring-boot-http-converter@4.0.6?package-id=e7fbb198954238fd",
       "type": "library",
       "name": "spring-boot-http-converter",
       "version": "4.0.6",
@@ -4918,16 +4918,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-http-converter-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-http-converter-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/spring-boot-jackson/spring-boot-jackson@4.0.6?package-id=b5d573c8f3f16dcd",
+      "bom-ref": "pkg:maven/spring-boot-jackson/spring-boot-jackson@4.0.6?package-id=258706028de343c6",
       "type": "library",
       "name": "spring-boot-jackson",
       "version": "4.0.6",
@@ -5007,16 +5007,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-jackson-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-jackson-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/spring-boot-jarmode-tools/spring-boot-jarmode-tools@4.0.6?package-id=e49fecc7b96cecfd",
+      "bom-ref": "pkg:maven/spring-boot-jarmode-tools/spring-boot-jarmode-tools@4.0.6?package-id=17a8d6eea548c6c0",
       "type": "library",
       "name": "spring-boot-jarmode-tools",
       "version": "4.0.6",
@@ -5112,16 +5112,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-jarmode-tools-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-jarmode-tools-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/spring-boot-servlet/spring-boot-servlet@4.0.6?package-id=02c63c295289cd71",
+      "bom-ref": "pkg:maven/spring-boot-servlet/spring-boot-servlet@4.0.6?package-id=29d8c63e9592d4b0",
       "type": "library",
       "name": "spring-boot-servlet",
       "version": "4.0.6",
@@ -5201,16 +5201,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-servlet-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-servlet-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/spring-boot-tomcat/spring-boot-tomcat@4.0.6?package-id=bd625b458de7fcb8",
+      "bom-ref": "pkg:maven/spring-boot-tomcat/spring-boot-tomcat@4.0.6?package-id=c32616ebb7122b3f",
       "type": "library",
       "name": "spring-boot-tomcat",
       "version": "4.0.6",
@@ -5290,16 +5290,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-tomcat-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-tomcat-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/spring-boot-validation/spring-boot-validation@4.0.6?package-id=ea3134ace3bbf20e",
+      "bom-ref": "pkg:maven/spring-boot-validation/spring-boot-validation@4.0.6?package-id=029de1061c3d54b3",
       "type": "library",
       "name": "spring-boot-validation",
       "version": "4.0.6",
@@ -5379,16 +5379,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-validation-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-validation-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/spring-boot-web-server/spring-boot-web-server@4.0.6?package-id=035174fd0c9ac501",
+      "bom-ref": "pkg:maven/spring-boot-web-server/spring-boot-web-server@4.0.6?package-id=5b1ba6dc4ec3f454",
       "type": "library",
       "name": "spring-boot-web-server",
       "version": "4.0.6",
@@ -5484,16 +5484,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-web-server-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-web-server-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/spring-boot-webmvc/spring-boot-webmvc@4.0.6?package-id=f8c39e968519dd5a",
+      "bom-ref": "pkg:maven/spring-boot-webmvc/spring-boot-webmvc@4.0.6?package-id=e0778124f75544b7",
       "type": "library",
       "name": "spring-boot-webmvc",
       "version": "4.0.6",
@@ -5573,16 +5573,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-webmvc-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-boot-webmvc-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-context@7.0.7?package-id=d025281e347144df",
+      "bom-ref": "pkg:maven/org.springframework/spring-context@7.0.7?package-id=4f826c7a51c469aa",
       "type": "library",
       "name": "spring-context",
       "version": "7.0.7",
@@ -5667,16 +5667,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-context-7.0.7.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-context-7.0.7.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-core@7.0.7?package-id=78532f37d6f360e6",
+      "bom-ref": "pkg:maven/org.springframework/spring-core@7.0.7?package-id=e3abee5201d69977",
       "type": "library",
       "name": "spring-core",
       "version": "7.0.7",
@@ -5945,16 +5945,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-core-7.0.7.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-core-7.0.7.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-expression@7.0.7?package-id=18ffc11ba88d47ff",
+      "bom-ref": "pkg:maven/org.springframework/spring-expression@7.0.7?package-id=3d5f126854b1b6f8",
       "type": "library",
       "name": "spring-expression",
       "version": "7.0.7",
@@ -6039,16 +6039,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-expression-7.0.7.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-expression-7.0.7.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-web@7.0.7?package-id=6ec283d22c9a15c3",
+      "bom-ref": "pkg:maven/org.springframework/spring-web@7.0.7?package-id=2c4cb49eb7a358e1",
       "type": "library",
       "name": "spring-web",
       "version": "7.0.7",
@@ -6133,16 +6133,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-web-7.0.7.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-web-7.0.7.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.springframework/spring-webmvc@7.0.7?package-id=c7d10fcd806682db",
+      "bom-ref": "pkg:maven/org.springframework/spring-webmvc@7.0.7?package-id=5e5b67bfd67aea70",
       "type": "library",
       "name": "spring-webmvc",
       "version": "7.0.7",
@@ -6227,16 +6227,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/spring-webmvc-7.0.7.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/spring-webmvc-7.0.7.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.codehaus.woodstox/stax2-api@4.3.0?package-id=f8e199dc55fff0f8",
+      "bom-ref": "pkg:maven/org.codehaus.woodstox/stax2-api@4.3.0?package-id=d83f979ccab21c23",
       "type": "library",
       "group": "org.codehaus.woodstox",
       "name": "stax2-api",
@@ -6357,7 +6357,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -6369,12 +6369,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/stax2-api-4.3.0.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/stax2-api-4.3.0.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.21?package-id=3518c53f7bc73eff",
+      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.21?package-id=bd72b42160d0253a",
       "type": "library",
       "name": "tomcat-embed-core",
       "version": "11.0.21",
@@ -6430,16 +6430,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/tomcat-embed-core-11.0.21.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/tomcat-embed-core-11.0.21.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@11.0.21?package-id=27e76d4b6b547f95",
+      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@11.0.21?package-id=1a1b6f1c07081de3",
       "type": "library",
       "name": "tomcat-embed-el",
       "version": "11.0.21",
@@ -6495,16 +6495,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/tomcat-embed-el-11.0.21.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/tomcat-embed-el-11.0.21.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@11.0.21?package-id=e371872c70db22c1",
+      "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@11.0.21?package-id=7c87dd7271bfab28",
       "type": "library",
       "name": "tomcat-embed-websocket",
       "version": "11.0.21",
@@ -6560,16 +6560,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/tomcat-embed-websocket-11.0.21.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/tomcat-embed-websocket-11.0.21.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.glassfish.jaxb/txw2@4.0.6?package-id=83c2ba22523dd331",
+      "bom-ref": "pkg:maven/org.glassfish.jaxb/txw2@4.0.6?package-id=566d270dce5129af",
       "type": "library",
       "group": "org.glassfish.jaxb",
       "name": "txw2",
@@ -6662,7 +6662,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -6674,12 +6674,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/txw2-4.0.6.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/txw2-4.0.6.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.2.0?package-id=3bcf4ed1f284937e",
+      "bom-ref": "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.2.0?package-id=0cf18441a563bfe6",
       "type": "library",
       "group": "com.fasterxml.woodstox",
       "name": "woodstox-core",
@@ -6804,7 +6804,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -6816,12 +6816,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/woodstox-core-7.2.0.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/woodstox-core-7.2.0.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.2?package-id=740eb8b480de9d10",
+      "bom-ref": "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.2?package-id=ce2557a7b7a0bac8",
       "type": "library",
       "group": "org.apache.ws.xmlschema",
       "name": "xmlschema-core",
@@ -6878,7 +6878,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -6890,12 +6890,12 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/xmlschema-core-2.3.2.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/xmlschema-core-2.3.2.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/net.java.dev.msv/xsdlib@2022.7?package-id=d25ae10c82d62e46",
+      "bom-ref": "pkg:maven/net.java.dev.msv/xsdlib@2022.7?package-id=74d337407d24c46e",
       "type": "library",
       "group": "net.java.dev.msv",
       "name": "xsdlib",
@@ -6944,7 +6944,7 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar"
         },
         {
           "name": "syft:metadata:-:artifactID",
@@ -6956,98 +6956,98 @@
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar:BOOT-INF/lib/woodstox-core-7.2.0.jar:net.java.dev.msv:xsdlib"
+          "value": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar:BOOT-INF/lib/woodstox-core-7.2.0.jar:net.java.dev.msv:xsdlib"
         }
       ]
     },
     {
-      "bom-ref": "34cfdb178edf422f",
+      "bom-ref": "920d18e0a90a5397",
       "type": "file",
-      "name": "/rmarting-apache-cxf-hello-world-1.0.0-SNAPSHOT.jar",
+      "name": "/rmarting-apache-cxf-hello-world-1.0.1-SNAPSHOT.jar",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "e4aca2e3ad76aece7085ada6e8c8c21306351309"
+          "content": "32934579628c1811fc967ee1daffd32e6a7f1f6f"
         },
         {
           "alg": "SHA-256",
-          "content": "1ea36894c05a047ca775fa55908b3b3f67eac00f28fae976974fe729e81329bc"
+          "content": "d929b8e9935dd69a3d5fefdf77b26198c3bf1c6c8b6fcf9cc12108d9eb787cd8"
         }
       ]
     }
   ],
   "dependencies": [
     {
-      "ref": "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.2.0?package-id=3bcf4ed1f284937e",
+      "ref": "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.2.0?package-id=0cf18441a563bfe6",
       "dependsOn": [
-        "pkg:maven/com.sun.xml.bind.jaxb/isorelax@20090621?package-id=81371a2038dab16d",
-        "pkg:maven/net.java.dev.msv/xsdlib@2022.7?package-id=d25ae10c82d62e46"
+        "pkg:maven/com.sun.xml.bind.jaxb/isorelax@20090621?package-id=56bc646c07ae20e9",
+        "pkg:maven/net.java.dev.msv/xsdlib@2022.7?package-id=74d337407d24c46e"
       ]
     },
     {
-      "ref": "pkg:maven/com.lightwell/rmarting-apache-cxf-hello-world@1.0.0-SNAPSHOT?package-id=5980155f00c6a8a4",
+      "ref": "pkg:maven/com.lightwell/rmarting-apache-cxf-hello-world@1.0.1-SNAPSHOT?package-id=dbb0566267a8afd3",
       "dependsOn": [
-        "pkg:maven/ch.qos.logback/logback-classic@1.5.32?package-id=6c60ddf21b1c9ecf",
-        "pkg:maven/ch.qos.logback/logback-core@1.5.32?package-id=c90d7db5eaf7247e",
-        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?package-id=57b719f1dced5819",
-        "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.2.0?package-id=3bcf4ed1f284937e",
-        "pkg:maven/com.fasterxml/classmate@1.7.3?package-id=75750f440478c5d8",
-        "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2?package-id=aa26d34efe938059",
-        "pkg:maven/commons-logging/commons-logging@1.3.6?package-id=a18db6bb0cce5306",
-        "pkg:maven/io.micrometer/micrometer-commons@1.16.5?package-id=12dcbded010f80c0",
-        "pkg:maven/io.micrometer/micrometer-observation@1.16.5?package-id=213b1fe6b0b1fcd9",
-        "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4?package-id=b9c2a54e1a329d4c",
-        "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0?package-id=737701be51280585",
-        "pkg:maven/jakarta.validation/jakarta.validation-api@3.1.1?package-id=7c241193e6b15135",
-        "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@4.0.0?package-id=1b3ae45fdfe42ea0",
-        "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.4?package-id=9be5e027cecac052",
-        "pkg:maven/org.apache.cxf/cxf-core@4.2.2?package-id=a6951b62faf668b9",
-        "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@4.2.2?package-id=1f58728ed26b5d76",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-client@4.2.2?package-id=5881d3e8cbe53563",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@4.2.2.rhlw-00006?package-id=d497bdf5d32d21ce",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@4.2.2.rhlw-00006?package-id=b16f79f397c7b425",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@4.2.2.rhlw-00006?package-id=cd72ee8b31fb57c1",
-        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@4.2.2.rhlw-00006?package-id=0efb68d42a7d1d5b",
-        "pkg:maven/org.apache.cxf/cxf-rt-security@4.2.2?package-id=6762e8e41153cb30",
-        "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.2?package-id=d44427fec6c6f85e",
-        "pkg:maven/org.apache.cxf/cxf-spring-boot-autoconfigure@4.2.2?package-id=f0fd7dfe6d85e127",
-        "pkg:maven/org.apache.cxf/cxf-spring-boot-starter-jaxrs@4.2.2?package-id=64a49b45bc9a4333",
-        "pkg:maven/org.apache.logging.log4j/log4j-api@2.25.4?package-id=d0e97e36ff80cd3d",
-        "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.25.4?package-id=c51f40582bae2dd8",
-        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.21?package-id=3518c53f7bc73eff",
-        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@11.0.21?package-id=27e76d4b6b547f95",
-        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@11.0.21?package-id=e371872c70db22c1",
-        "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.2?package-id=740eb8b480de9d10",
-        "pkg:maven/org.codehaus.woodstox/stax2-api@4.3.0?package-id=f8e199dc55fff0f8",
-        "pkg:maven/org.eclipse.angus/angus-activation@2.0.3?package-id=4238aa53bfb45348",
-        "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.6?package-id=ba3aaacda7d6f6f4",
-        "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.6?package-id=e6437e3d25b0ea0f",
-        "pkg:maven/org.glassfish.jaxb/txw2@4.0.6?package-id=83c2ba22523dd331",
-        "pkg:maven/org.hibernate.validator/hibernate-validator@9.0.1.Final?package-id=9d88bc74627519d1",
-        "pkg:maven/org.jboss.logging/jboss-logging@3.6.3.Final?package-id=ce710a83432974b5",
-        "pkg:maven/org.jspecify.jspecify/jspecify@1.0.0?package-id=7fe2175bef10e43c",
-        "pkg:maven/org.slf4j/jul-to-slf4j@2.0.17?package-id=c9cb43868ceb613a",
-        "pkg:maven/org.slf4j/slf4j-api@2.0.17?package-id=7409f88d540d5f30",
-        "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@4.0.6?package-id=5e7d275f592b4f1f",
-        "pkg:maven/org.springframework.boot/spring-boot@4.0.6?package-id=b89a3fd7d7e1b20e",
-        "pkg:maven/org.springframework/spring-aop@7.0.7?package-id=378be27c4c77b424",
-        "pkg:maven/org.springframework/spring-beans@7.0.7?package-id=cfd6b1d4fce768a7",
-        "pkg:maven/org.springframework/spring-context@7.0.7?package-id=d025281e347144df",
-        "pkg:maven/org.springframework/spring-core@7.0.7?package-id=78532f37d6f360e6",
-        "pkg:maven/org.springframework/spring-expression@7.0.7?package-id=18ffc11ba88d47ff",
-        "pkg:maven/org.springframework/spring-web@7.0.7?package-id=6ec283d22c9a15c3",
-        "pkg:maven/org.springframework/spring-webmvc@7.0.7?package-id=c7d10fcd806682db",
-        "pkg:maven/org.yaml/snakeyaml@2.5?package-id=209fab1a67dfca8d",
-        "pkg:maven/spring-boot-http-converter/spring-boot-http-converter@4.0.6?package-id=306c12c571067ea6",
-        "pkg:maven/spring-boot-jackson/spring-boot-jackson@4.0.6?package-id=b5d573c8f3f16dcd",
-        "pkg:maven/spring-boot-jarmode-tools/spring-boot-jarmode-tools@4.0.6?package-id=e49fecc7b96cecfd",
-        "pkg:maven/spring-boot-servlet/spring-boot-servlet@4.0.6?package-id=02c63c295289cd71",
-        "pkg:maven/spring-boot-tomcat/spring-boot-tomcat@4.0.6?package-id=bd625b458de7fcb8",
-        "pkg:maven/spring-boot-validation/spring-boot-validation@4.0.6?package-id=ea3134ace3bbf20e",
-        "pkg:maven/spring-boot-web-server/spring-boot-web-server@4.0.6?package-id=035174fd0c9ac501",
-        "pkg:maven/spring-boot-webmvc/spring-boot-webmvc@4.0.6?package-id=f8c39e968519dd5a",
-        "pkg:maven/tools.jackson.core/jackson-core@3.1.2?package-id=8ba2d6f186ce1999",
-        "pkg:maven/tools.jackson.core/jackson-databind@3.1.2?package-id=ff509ee340fd95ff"
+        "pkg:maven/ch.qos.logback/logback-classic@1.5.32?package-id=bdcd8ab140c7fb60",
+        "pkg:maven/ch.qos.logback/logback-core@1.5.32?package-id=6af51dbfe85edc23",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?package-id=9e781ad6e1e215b1",
+        "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.2.0?package-id=0cf18441a563bfe6",
+        "pkg:maven/com.fasterxml/classmate@1.7.3?package-id=f6687a8e5d39d6c9",
+        "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2?package-id=cd8c36df70794a2b",
+        "pkg:maven/commons-logging/commons-logging@1.3.6?package-id=f0f6566576faa49d",
+        "pkg:maven/io.micrometer/micrometer-commons@1.16.5?package-id=6a78170f5d4e3fa4",
+        "pkg:maven/io.micrometer/micrometer-observation@1.16.5?package-id=dce19cbb069cabfd",
+        "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4?package-id=40caefe190bf245a",
+        "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0?package-id=68a77a2ba6fa125d",
+        "pkg:maven/jakarta.validation/jakarta.validation-api@3.1.1?package-id=34dd49951a0b7f0c",
+        "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@4.0.0?package-id=b09a834fdfdeb333",
+        "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.4?package-id=b1cd237b8145407f",
+        "pkg:maven/org.apache.cxf/cxf-core@4.2.2?package-id=070dc86109856a39",
+        "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxrs@4.2.2?package-id=4380d427d4270988",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-client@4.2.2?package-id=906d1808f291be1d",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-json-basic@4.2.2.rhlw-00006?package-id=fc32d7cc9ca9bfc7",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose-jaxrs@4.2.2.rhlw-00006?package-id=2c8b77d9041db9a5",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-jose@4.2.2.rhlw-00006?package-id=91fed4253279b1f3",
+        "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@4.2.2.rhlw-00006?package-id=0de5b393ec2ac946",
+        "pkg:maven/org.apache.cxf/cxf-rt-security@4.2.2?package-id=3208b5ed235c3853",
+        "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.2?package-id=fdcea1d6373fea71",
+        "pkg:maven/org.apache.cxf/cxf-spring-boot-autoconfigure@4.2.2?package-id=3f8c1dd057585ad4",
+        "pkg:maven/org.apache.cxf/cxf-spring-boot-starter-jaxrs@4.2.2?package-id=17c062cc51b10073",
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.25.4?package-id=b70fcab9768e9d83",
+        "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.25.4?package-id=bd0fd1c288263a73",
+        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.21?package-id=bd72b42160d0253a",
+        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@11.0.21?package-id=1a1b6f1c07081de3",
+        "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@11.0.21?package-id=7c87dd7271bfab28",
+        "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.2?package-id=ce2557a7b7a0bac8",
+        "pkg:maven/org.codehaus.woodstox/stax2-api@4.3.0?package-id=d83f979ccab21c23",
+        "pkg:maven/org.eclipse.angus/angus-activation@2.0.3?package-id=23f61549394fcaca",
+        "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.6?package-id=112dfab00ccefb6b",
+        "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.6?package-id=12cbb8c482b8af14",
+        "pkg:maven/org.glassfish.jaxb/txw2@4.0.6?package-id=566d270dce5129af",
+        "pkg:maven/org.hibernate.validator/hibernate-validator@9.0.1.Final?package-id=b94eedca66b1bd5d",
+        "pkg:maven/org.jboss.logging/jboss-logging@3.6.3.Final?package-id=ec7235d41080c7b0",
+        "pkg:maven/org.jspecify.jspecify/jspecify@1.0.0?package-id=ac1b7007ae78ae54",
+        "pkg:maven/org.slf4j/jul-to-slf4j@2.0.17?package-id=c44bce867c47fd14",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.17?package-id=5cb5f77739d27ecf",
+        "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@4.0.6?package-id=08921868381cd289",
+        "pkg:maven/org.springframework.boot/spring-boot@4.0.6?package-id=41db6bf10192ead5",
+        "pkg:maven/org.springframework/spring-aop@7.0.7?package-id=3e795898a4daddb0",
+        "pkg:maven/org.springframework/spring-beans@7.0.7?package-id=7f634bb4d53ebfcc",
+        "pkg:maven/org.springframework/spring-context@7.0.7?package-id=4f826c7a51c469aa",
+        "pkg:maven/org.springframework/spring-core@7.0.7?package-id=e3abee5201d69977",
+        "pkg:maven/org.springframework/spring-expression@7.0.7?package-id=3d5f126854b1b6f8",
+        "pkg:maven/org.springframework/spring-web@7.0.7?package-id=2c4cb49eb7a358e1",
+        "pkg:maven/org.springframework/spring-webmvc@7.0.7?package-id=5e5b67bfd67aea70",
+        "pkg:maven/org.yaml/snakeyaml@2.5?package-id=432a4e091bcfdf27",
+        "pkg:maven/spring-boot-http-converter/spring-boot-http-converter@4.0.6?package-id=e7fbb198954238fd",
+        "pkg:maven/spring-boot-jackson/spring-boot-jackson@4.0.6?package-id=258706028de343c6",
+        "pkg:maven/spring-boot-jarmode-tools/spring-boot-jarmode-tools@4.0.6?package-id=17a8d6eea548c6c0",
+        "pkg:maven/spring-boot-servlet/spring-boot-servlet@4.0.6?package-id=29d8c63e9592d4b0",
+        "pkg:maven/spring-boot-tomcat/spring-boot-tomcat@4.0.6?package-id=c32616ebb7122b3f",
+        "pkg:maven/spring-boot-validation/spring-boot-validation@4.0.6?package-id=029de1061c3d54b3",
+        "pkg:maven/spring-boot-web-server/spring-boot-web-server@4.0.6?package-id=5b1ba6dc4ec3f454",
+        "pkg:maven/spring-boot-webmvc/spring-boot-webmvc@4.0.6?package-id=e0778124f75544b7",
+        "pkg:maven/tools.jackson.core/jackson-core@3.1.2?package-id=520d3624008c19bb",
+        "pkg:maven/tools.jackson.core/jackson-databind@3.1.2?package-id=9cd19c9b96748cdc"
       ]
     }
   ]
